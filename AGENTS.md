@@ -4,7 +4,7 @@
 
 Before changing, fixing, reviewing, or planning anything in this Roblox project:
 
-1. Load every `roblox-*` skill in `.agents/skills/` that matches the task (for example `roblox-luau-architecture`, `roblox-ui`, `roblox-data`, `roblox-networking`, `roblox-studio-mcp`).
+1. Load every `roblox-*` skill that matches the task (installed globally from `TabooHarmony/roblox-brain` in `~/.agents/skills/` / `~/.gemini/config/skills/`, or locally in `.agents/skills/` — for example `roblox-luau`, `roblox-architecture`, `roblox-ui`, `roblox-data`, `roblox-networking`, `roblox-studio-mcp`). If the `roblox-*` skills are missing, install them globally with `npx skills add TabooHarmony/roblox-brain -g -y` (never commit `.agents/skills/` or `skills-lock.json`).
 2. Read the entire `SKILL.md` before taking action. Prefer the skills and official Roblox documentation over memory for Roblox APIs, and note which skills you loaded.
 3. Verify changes in Roblox Studio via the `roblox_studio` MCP server (inspecting the tree, reading scripts, and running playtests when appropriate). Prefer editing Studio scripts via `roblox_studio` MCP tools (`multi_edit`) when connected to Studio so Studio and `sync/` stay consistent.
 

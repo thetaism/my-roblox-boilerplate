@@ -19,3 +19,4 @@ This is my personal Roblox Luau project template, extracted and refined from my 
 3. Update `pesde.toml` (`name`), `Constants.luau` (placeholder `0` product/pass IDs), `DefaultData.luau`, and `GuiRegistry.luau` (`Main` `ScreenGui`).
 4. `PlayerStateConfig.luau` defaults to `Scope = "Production"` and `TrackedStats = { "Coins" }` — adjust if you want a mock test scope.
 5. Replace or remove `ExampleServer.luau` and `ExampleClient.luau` before shipping.
+6. *(Optional, for AI agents)* Install `roblox-brain` globally so skills stay out of git and stay up to date via `npx skills update -g`: `npx skills add TabooHarmony/roblox-brain -g -y`.

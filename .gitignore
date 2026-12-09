@@ -6,3 +6,5 @@ sourcemap.json
 *.rbxlx
 .DS_Store
 .vscode/
+.agents/skills/
+skills-lock.json
