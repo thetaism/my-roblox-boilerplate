@@ -1,5 +1,14 @@
 --!strict
 
+--[[
+████████╗██╗  ██╗███████╗████████╗ █████╗       ██╗██████╗
+╚══██╔══╝██║  ██║██╔════╝╚══██╔══╝██╔══██╗     ██╔╝╚════██╗
+   ██║   ███████║█████╗     ██║   ███████║    ██╔╝  █████╔╝
+   ██║   ██╔══██║██╔══╝     ██║   ██╔══██║    ╚██╗  ╚═══██╗
+   ██║   ██║  ██║███████╗   ██║   ██║  ██║     ╚██╗██████╔╝
+   ╚═╝   ╚═╝  ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝      ╚═╝╚═════╝
+]]
+
 const Signal = require("@game/ReplicatedStorage/StaticPackages/Signal")
 const PlayerStateServer = require("@game/ReplicatedStorage/StaticPackages/PlayerState/PlayerStateServer")
 const Functions = require("@game/ReplicatedStorage/Common/Functions")

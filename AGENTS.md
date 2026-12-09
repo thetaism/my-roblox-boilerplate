@@ -30,6 +30,18 @@ Before changing, fixing, reviewing, or planning anything in this Roblox project:
 ## Luau Style & Formatting
 
 - **Strict mode:** Start every module with `--!strict`.
+- **Watermark:** Place the project watermark block after `--!strict` (separated by a blank line) at the top of every first-party `.luau` script and module (`ServerStart.server.luau`, `ClientStart.client.luau`, `ModuleLoader.luau`, `Common/`, `Source/`, `Remotes.luau`). Never add it to third-party/vendored packages (`StaticPackages/`, `Packages/`) or non-Luau files:
+
+```luau
+--[[
+████████╗██╗  ██╗███████╗████████╗ █████╗       ██╗██████╗
+╚══██╔══╝██║  ██║██╔════╝╚══██╔══╝██╔══██╗     ██╔╝╚════██╗
+   ██║   ███████║█████╗     ██║   ███████║    ██╔╝  █████╔╝
+   ██║   ██╔══██║██╔══╝     ██║   ██╔══██║    ╚██╗  ╚═══██╗
+   ██║   ██║  ██║███████╗   ██║   ██║  ██║     ╚██╗██████╔╝
+   ╚═╝   ╚═╝  ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝      ╚═╝╚═════╝
+]]
+```
 - **Immutability:** Use `const` for all non-reassigned bindings (services, requires, constants, `const function` helpers, and single-assignment locals). Reserve `local` strictly for mutable variables.
 - **Require-by-string:** Always use strictly top-down string requires starting from `@game/...` (e.g., `require("@game/ReplicatedStorage/Common/Constants")`, `require("@game/ServerScriptService/Source/Core/PurchaseReceipt")`). Never use dot-notation (`require(script.Parent...)`) or relative (`./`, `../`) requires.
 - **Singleton vs. class:** Name singleton modules directly after their domain or feature without `"Manager"`, `"Service"`, or `"Controller"` suffixes (e.g., `PlayerData`, `PurchaseReceipt`, `HUD`, `ExampleServer`), using dot-notation (`Module.Method(player, ...)`). Extract a `.new(...)` class with `:Destroy()` for multi-instance entities.

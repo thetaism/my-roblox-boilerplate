@@ -1,5 +1,14 @@
 --!strict
 
+--[[
+████████╗██╗  ██╗███████╗████████╗ █████╗       ██╗██████╗
+╚══██╔══╝██║  ██║██╔════╝╚══██╔══╝██╔══██╗     ██╔╝╚════██╗
+   ██║   ███████║█████╗     ██║   ███████║    ██╔╝  █████╔╝
+   ██║   ██╔══██║██╔══╝     ██║   ██╔══██║    ╚██╗  ╚═══██╗
+   ██║   ██║  ██║███████╗   ██║   ██║  ██║     ╚██╗██████╔╝
+   ╚═╝   ╚═╝  ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝      ╚═╝╚═════╝
+]]
+
 const ReplicatedStorage = game:GetService("ReplicatedStorage")
 const RunService = game:GetService("RunService")
 const ServerScriptService = game:GetService("ServerScriptService")
