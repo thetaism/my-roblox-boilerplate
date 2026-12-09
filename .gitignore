@@ -1,0 +1,7 @@
+.pesde/
+roblox_packages/
+sync/ReplicatedStorage/Packages/
+sourcemap.json
+*.rbxl
+*.rbxlx
+.DS_Store
